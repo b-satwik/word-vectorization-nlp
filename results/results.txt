@@ -1,0 +1,15 @@
+
+BoW + Logistic Regression
+Accuracy: 0.8581
+F1 Score: 0.8592122234348646
+Time: 3.29 sec
+
+TF-IDF + Logistic Regression
+Accuracy: 0.8752
+F1 Score: 0.8754491017964072
+Time: 2.38 sec
+
+TF-IDF + SVM
+Accuracy: 0.8614
+F1 Score: 0.862062101910828
+Time: 3.36 sec
