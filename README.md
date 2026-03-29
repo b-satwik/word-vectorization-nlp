@@ -22,6 +22,7 @@ Models:
 - Support Vector Machine (SVM)
 
 ## Project Structure
+```
 word-vectorization/
 ├── data/
 ├── results/
@@ -29,11 +30,12 @@ word-vectorization/
 ├── presentation/
 ├── src/
 ├── screenshots/
-│ ├── output_summary.png
-│ ├── output_detailed.png
+│   ├── output_summary.png
+│   ├── output_detailed.png
 ├── main.py
 ├── README.md
 └── requirements.txt
+```
 
 
 ## Results
@@ -68,7 +70,7 @@ python main.py
 TF-IDF combined with Logistic Regression provides the best balance between accuracy and computational efficiency for >
 
 # Authors
-Boyina Bala Satwik
+Boyina Bala Satwik, 
 C. Charith Reddy
 # Subject
 Machine Learning in Cybersecurity (24CYS214)
