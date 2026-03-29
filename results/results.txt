@@ -1,15 +1,42 @@
 
-BoW + Logistic Regression
+===== BoW + Logistic Regression =====
 Accuracy: 0.8581
-F1 Score: 0.8592122234348646
-Time: 3.29 sec
+F1 Score: 0.8592
+Time: 3.32 sec
+              precision    recall  f1-score   support
 
-TF-IDF + Logistic Regression
+           0       0.86      0.85      0.86      5001
+           1       0.85      0.87      0.86      4999
+
+    accuracy                           0.86     10000
+   macro avg       0.86      0.86      0.86     10000
+weighted avg       0.86      0.86      0.86     10000
+
+
+===== TF-IDF + Logistic Regression =====
 Accuracy: 0.8752
-F1 Score: 0.8754491017964072
-Time: 2.38 sec
+F1 Score: 0.8754
+Time: 2.58 sec
+              precision    recall  f1-score   support
 
-TF-IDF + SVM
+           0       0.88      0.87      0.87      5001
+           1       0.87      0.88      0.88      4999
+
+    accuracy                           0.88     10000
+   macro avg       0.88      0.88      0.88     10000
+weighted avg       0.88      0.88      0.88     10000
+
+
+===== TF-IDF + SVM =====
 Accuracy: 0.8614
-F1 Score: 0.862062101910828
-Time: 3.36 sec
+F1 Score: 0.8621
+Time: 3.52 sec
+              precision    recall  f1-score   support
+
+           0       0.87      0.86      0.86      5001
+           1       0.86      0.87      0.86      4999
+
+    accuracy                           0.86     10000
+   macro avg       0.86      0.86      0.86     10000
+weighted avg       0.86      0.86      0.86     10000
+
